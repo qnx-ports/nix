@@ -105,7 +105,7 @@ impl Errno {
 
     pub const fn from_raw(err: i32) -> Errno {
         #[allow(deprecated)]
-        from_i32(err)
+        Self::from_i32(err)
     }
 
     pub fn desc(self) -> &'static str {

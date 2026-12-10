@@ -8,6 +8,7 @@ fn main() {
         freebsd: { target_os = "freebsd" },
         illumos: { target_os = "illumos" },
         linux: { target_os = "linux" },
+        qnx: { target_os = "qnx" },
         macos: { target_os = "macos" },
         netbsd: { target_os = "netbsd" },
         openbsd: { target_os = "openbsd" },
